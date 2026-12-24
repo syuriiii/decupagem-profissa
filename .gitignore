@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Segredos (nunca versionar)
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+
+# Material bruto e saídas geradas dos projetos (pesado / regenerável / mídia de cliente)
+projetos/*/brutos/
+projetos/*/audios/
+projetos/*/tmp/
+projetos/*/final/
+projetos/*/frames/
+projetos/*/checagem/
+projetos/*/vidaudio/
+projetos/*/vidtrans/
+projetos/*/trabalho/
+projetos/*/assets/
+
+# Saídas do exemplo sintético
+exemplos/*/*.mp4
+
+# Pacotes gerados
+*.zip
